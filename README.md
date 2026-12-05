@@ -28,6 +28,10 @@ Index of the reproducibility packages for the hyperconical modified gravity (HMG
   — *Comparison of HMG and flat rotation velocities inferred from galaxy-galaxy weak lensing* (ApJ 982, 70, 2025)
   — Python and R scripts reproducing the paper's figures and the MOND, gamma-HMG and eps-HMG fits to the Mistele et al. weak-lensing velocities: a0 = 1.21e-10 m/s^2 (circular) and 1.60e-10 m/s^2 (flat, fitted on the 22 independent points).
 
+- [bullet_cluster_lensing](https://github.com/robertmonjo/bullet_cluster_lensing)
+  — *The Bullet Cluster without dark matter? Lensing and collision velocity in hyperconical gravity*
+  — Python scripts testing HMG against MOND and LambdaCDM on two observables at once: the strong-lensing deflections around the three core regions, and the collision velocity. The acceleration scale is fixed by the lensing and held fixed, so the velocity is a prediction; the timing argument is calibrated against MICE halo pairs and the bow shock is carried through as a second anchor.
+
 - [lensing_RAR_KiDS](https://github.com/robertmonjo/lensing_RAR_KiDS)
   — *Weak-lensing radial acceleration relation of KiDS-1000 isolated galaxies: A test of hyperconical modified gravity* (A&A 716, A64, 2026; [doi:10.1051/0004-6361/202662683](https://doi.org/10.1051/0004-6361/202662683))
   — Python scripts: Figures 1, A.1 and A.2 and Tables 1, 2, A.1 and A.2, testing HMG against MOND and LambdaCDM (analytical halo model and MICE2 simulation) on the radial-acceleration relation of isolated galaxies from KiDS-1000 galaxy-galaxy weak lensing.
