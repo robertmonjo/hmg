@@ -29,8 +29,8 @@ Index of the reproducibility packages for the hyperconical modified gravity (HMG
   — Python and R scripts reproducing the paper's figures and the MOND, gamma-HMG and eps-HMG fits to the Mistele et al. weak-lensing velocities: a0 = 1.21e-10 m/s^2 (circular) and 1.60e-10 m/s^2 (flat, fitted on the 22 independent points).
 
 - [lensing_RAR_KiDS](https://github.com/robertmonjo/lensing_RAR_KiDS)
-  — *Weak-lensing radial acceleration relation of KiDS-1000 isolated galaxies*
-  — Python scripts testing HMG against MOND and LambdaCDM on the radial-acceleration relation of isolated galaxies from KiDS-1000 galaxy-galaxy weak lensing.
+  — *Weak-lensing radial acceleration relation of KiDS-1000 isolated galaxies: A test of hyperconical modified gravity* (A&A 716, A64, 2026; [doi:10.1051/0004-6361/202662683](https://doi.org/10.1051/0004-6361/202662683))
+  — Python scripts: Figures 1, A.1 and A.2 and Tables 1, 2, A.1 and A.2, testing HMG against MOND and LambdaCDM (analytical halo model and MICE2 simulation) on the radial-acceleration relation of isolated galaxies from KiDS-1000 galaxy-galaxy weak lensing.
 
 - [inhomogeneous_cosmology](https://github.com/robertmonjo/inhomogeneous_cosmology)
   — *Study of the observational compatibility of an inhomogeneous cosmology with linear expansion according to SNe Ia* (PRD 96, 103505, 2017)
