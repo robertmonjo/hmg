@@ -16,6 +16,10 @@ Index of the reproducibility packages for the hyperconical modified gravity (HMG
   — *Gas-rich ultra-diffuse galaxies: alleviating the MOND tension with HMG* (MNRAS 549, 2026; [doi:10.1093/mnras/stag965](https://doi.org/10.1093/mnras/stag965))
   — Python and R scripts, Table 2, beardplot figure.
 
+- [udg_self_vicinity](https://github.com/robertmonjo/udg_self_vicinity)
+  — *Self-vicinity resolves gas-rich ultra-diffuse galaxies in modified gravity* (MNRAS Letters, submitted; [doi:10.5281/zenodo.24973257](https://doi.org/10.5281/zenodo.24973257))
+  — Python scripts: Table 1, the 95 per cent limits on the vicinity scale and the chi-square figure, checked against the paper by `verify_results.py`.
+
 ## Weak lensing
 
 - [weak_lensing_flat_rotation](https://github.com/robertmonjo/weak_lensing_flat_rotation)
