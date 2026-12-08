@@ -51,7 +51,7 @@ Index of the reproducibility packages for the hyperconical modified gravity (HMG
   — Python and R scripts: SNe Ia (SCP Union2.1) distance-modulus and F_T fits, isochronous hypersurfaces, and chi^2 vs curvature for the three hyperconical projections; the three official figures are verified against arXiv:1710.09697 (v4).
 
 - [bao_sn_bbn](https://github.com/robertmonjo/bao_sn_bbn)
-  — *Coasting cosmology compatible with BAO and nucleosynthesis* (accepted, Physics Letters B, 2026; art. 141248)
+  — *Coasting cosmology compatible with BAO and nucleosynthesis* (Physics Letters B, 2026, art. 141248; [doi:10.1016/j.physletb.2026.141248](https://doi.org/10.1016/j.physletb.2026.141248))
   — Python scripts: the hyperconical coasting universe (a(t) ~ t) fitted to DESI DR1 BAO, Pantheon+ SNe Ia, and primordial nucleosynthesis, with a two-parameter running projection index alpha(z) that reproduces the helium fraction Y_p and the D/H ratio (Table 1).
 
 - [hippopede](https://github.com/robertmonjo/hippopede)
