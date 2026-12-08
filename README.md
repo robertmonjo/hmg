@@ -40,6 +40,10 @@ Index of the reproducibility packages for the hyperconical modified gravity (HMG
   — *The Bullet Cluster without dark matter? Lensing and collision velocity in hyperconical gravity*
   — Python scripts testing HMG against MOND and LambdaCDM on two observables at once: the strong-lensing deflections around the three core regions, and the collision velocity. The acceleration scale is fixed by the lensing and held fixed, so the velocity is a prediction; the timing argument is calibrated against MICE halo pairs and the bow shock is carried through as a second anchor.
 
+- [cluster_galaxy_relation](https://github.com/robertmonjo/cluster_galaxy_relation)
+  — *Hyperconical gravity from galaxy to cluster scales* (in preparation)
+  — Python package: Tables 1, 2 and 3 and Figure 1, fitting the one- and two-parameter forms to 211 systems and 3936 measurements, from six ultra-diffuse galaxies to twenty lensing clusters, and scoring them against Milgromian dynamics and an NFW halo with a two-halo term on the same statistic. The acceleration scale is the cosmic 2c/t_0, with no new constant; the regression tests compare every table cell against the published values.
+
 ## Cosmology
 
 - [inhomogeneous_cosmology](https://github.com/robertmonjo/inhomogeneous_cosmology)
