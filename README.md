@@ -59,7 +59,7 @@ Index of the reproducibility packages for the hyperconical modified gravity (HMG
   — Python scripts: the hyperconical coasting universe (a(t) ~ t) fitted to DESI DR1 BAO, Pantheon+ SNe Ia, and primordial nucleosynthesis, with a two-parameter running projection index alpha(z) that reproduces the helium fraction Y_p and the D/H ratio (Table 1).
 
 - [hippopede](https://github.com/robertmonjo/hippopede)
-  — *Hippopede universe to model sector-dependent acceleration* (in preparation for EPJC)
+  — *Hippopede universe to model sector-dependent acceleration* (in preparation for EPJC; [doi:10.5281/zenodo.25330327](https://doi.org/10.5281/zenodo.25330327))
   — Python scripts (`run_all.py`) reproducing the figures, tables and quoted numbers from public data; an extended run adds the light-cone average, the quasar dipoles and the unbinned supernovae.
 
 ## Scope
