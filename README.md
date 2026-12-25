@@ -62,6 +62,10 @@ Index of the reproducibility packages for the hyperconical modified gravity (HMG
   — *Hippopede universe to model sector-dependent acceleration* (in preparation for EPJC; [doi:10.5281/zenodo.25330327](https://doi.org/10.5281/zenodo.25330327))
   — Python scripts (`run_all.py`) reproducing the figures, tables and quoted numbers from public data; an extended run adds the light-cone average, the quasar dipoles and the unbinned supernovae.
 
+- [acceleration_theorem](https://github.com/robertmonjo/acceleration_theorem)
+  — *Theorem: finite affine cosmic time produces an apparent acceleration for isotropic comoving observers* (in preparation; [doi:10.5281/zenodo.25634498](https://doi.org/10.5281/zenodo.25634498))
+  — Python scripts (`run_all.py`, 109 checks) for every number of the paper, including the cosmic-chronometer test with its covariance, and a Lean 4 formalisation of the algebraic and analytic steps (139 results, no `sorry`).
+
 ## Scope
 
 The studies span galaxy rotation, galaxy clusters, weak lensing and cosmology. New repositories join the list as papers come out.
